@@ -39,6 +39,7 @@ Solved Problems of Leet_Code
 | [0495-teemo-attacking](https://github.com/23ShubhamCodes/LeetCode/tree/master/0495-teemo-attacking) |
 | [0496-next-greater-element-i](https://github.com/23ShubhamCodes/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0506-relative-ranks](https://github.com/23ShubhamCodes/LeetCode/tree/master/0506-relative-ranks) |
+| [0561-array-partition](https://github.com/23ShubhamCodes/LeetCode/tree/master/0561-array-partition) |
 | [0566-reshape-the-matrix](https://github.com/23ShubhamCodes/LeetCode/tree/master/0566-reshape-the-matrix) |
 | [0575-distribute-candies](https://github.com/23ShubhamCodes/LeetCode/tree/master/0575-distribute-candies) |
 | [0598-range-addition-ii](https://github.com/23ShubhamCodes/LeetCode/tree/master/0598-range-addition-ii) |
@@ -194,6 +195,7 @@ Solved Problems of Leet_Code
 | [0414-third-maximum-number](https://github.com/23ShubhamCodes/LeetCode/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/23ShubhamCodes/LeetCode/tree/master/0455-assign-cookies) |
 | [0506-relative-ranks](https://github.com/23ShubhamCodes/LeetCode/tree/master/0506-relative-ranks) |
+| [0561-array-partition](https://github.com/23ShubhamCodes/LeetCode/tree/master/0561-array-partition) |
 | [0645-set-mismatch](https://github.com/23ShubhamCodes/LeetCode/tree/master/0645-set-mismatch) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/23ShubhamCodes/LeetCode/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0905-sort-array-by-parity](https://github.com/23ShubhamCodes/LeetCode/tree/master/0905-sort-array-by-parity) |
@@ -207,6 +209,7 @@ Solved Problems of Leet_Code
 | ------- |
 | [0011-container-with-most-water](https://github.com/23ShubhamCodes/LeetCode/tree/master/0011-container-with-most-water) |
 | [0455-assign-cookies](https://github.com/23ShubhamCodes/LeetCode/tree/master/0455-assign-cookies) |
+| [0561-array-partition](https://github.com/23ShubhamCodes/LeetCode/tree/master/0561-array-partition) |
 | [2706-buy-two-chocolates](https://github.com/23ShubhamCodes/LeetCode/tree/master/2706-buy-two-chocolates) |
 | [2789-largest-element-in-an-array-after-merge-operations](https://github.com/23ShubhamCodes/LeetCode/tree/master/2789-largest-element-in-an-array-after-merge-operations) |
 ## Sliding Window
@@ -302,6 +305,7 @@ Solved Problems of Leet_Code
 |  |
 | ------- |
 | [0274-h-index](https://github.com/23ShubhamCodes/LeetCode/tree/master/0274-h-index) |
+| [0561-array-partition](https://github.com/23ShubhamCodes/LeetCode/tree/master/0561-array-partition) |
 | [1051-height-checker](https://github.com/23ShubhamCodes/LeetCode/tree/master/1051-height-checker) |
 ## Bubble Sort
 |  |
