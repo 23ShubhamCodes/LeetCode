@@ -44,6 +44,7 @@ Solved Problems of Leet_Code
 | [0575-distribute-candies](https://github.com/23ShubhamCodes/LeetCode/tree/master/0575-distribute-candies) |
 | [0598-range-addition-ii](https://github.com/23ShubhamCodes/LeetCode/tree/master/0598-range-addition-ii) |
 | [0645-set-mismatch](https://github.com/23ShubhamCodes/LeetCode/tree/master/0645-set-mismatch) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/23ShubhamCodes/LeetCode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/23ShubhamCodes/LeetCode/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0832-flipping-an-image](https://github.com/23ShubhamCodes/LeetCode/tree/master/0832-flipping-an-image) |
 | [0905-sort-array-by-parity](https://github.com/23ShubhamCodes/LeetCode/tree/master/0905-sort-array-by-parity) |
@@ -186,6 +187,7 @@ Solved Problems of Leet_Code
 | ------- |
 | [0035-search-insert-position](https://github.com/23ShubhamCodes/LeetCode/tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/23ShubhamCodes/LeetCode/tree/master/0074-search-a-2d-matrix) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/23ShubhamCodes/LeetCode/tree/master/0744-find-smallest-letter-greater-than-target) |
 ## Sorting
 |  |
 | ------- |
