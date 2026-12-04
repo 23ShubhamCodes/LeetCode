@@ -26,6 +26,7 @@ Solved Problems of Leet_Code
 | [0219-contains-duplicate-ii](https://github.com/23ShubhamCodes/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/23ShubhamCodes/LeetCode/tree/master/0228-summary-ranges) |
 | [0238-product-of-array-except-self](https://github.com/23ShubhamCodes/LeetCode/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/23ShubhamCodes/LeetCode/tree/master/0268-missing-number) |
 | [0274-h-index](https://github.com/23ShubhamCodes/LeetCode/tree/master/0274-h-index) |
 | [0283-move-zeroes](https://github.com/23ShubhamCodes/LeetCode/tree/master/0283-move-zeroes) |
 | [0289-game-of-life](https://github.com/23ShubhamCodes/LeetCode/tree/master/0289-game-of-life) |
@@ -87,6 +88,7 @@ Solved Problems of Leet_Code
 | [0169-majority-element](https://github.com/23ShubhamCodes/LeetCode/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/23ShubhamCodes/LeetCode/tree/master/0205-isomorphic-strings) |
 | [0219-contains-duplicate-ii](https://github.com/23ShubhamCodes/LeetCode/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/23ShubhamCodes/LeetCode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/23ShubhamCodes/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/23ShubhamCodes/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/23ShubhamCodes/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -110,6 +112,7 @@ Solved Problems of Leet_Code
 | [0066-plus-one](https://github.com/23ShubhamCodes/LeetCode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/23ShubhamCodes/LeetCode/tree/master/0067-add-binary) |
 | [0168-excel-sheet-column-title](https://github.com/23ShubhamCodes/LeetCode/tree/master/0168-excel-sheet-column-title) |
+| [0268-missing-number](https://github.com/23ShubhamCodes/LeetCode/tree/master/0268-missing-number) |
 | [0396-rotate-function](https://github.com/23ShubhamCodes/LeetCode/tree/master/0396-rotate-function) |
 | [0598-range-addition-ii](https://github.com/23ShubhamCodes/LeetCode/tree/master/0598-range-addition-ii) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/23ShubhamCodes/LeetCode/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
@@ -144,6 +147,7 @@ Solved Problems of Leet_Code
 | ------- |
 | [0067-add-binary](https://github.com/23ShubhamCodes/LeetCode/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/23ShubhamCodes/LeetCode/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/23ShubhamCodes/LeetCode/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/23ShubhamCodes/LeetCode/tree/master/0645-set-mismatch) |
 | [0832-flipping-an-image](https://github.com/23ShubhamCodes/LeetCode/tree/master/0832-flipping-an-image) |
 ## Simulation
@@ -188,6 +192,7 @@ Solved Problems of Leet_Code
 | ------- |
 | [0035-search-insert-position](https://github.com/23ShubhamCodes/LeetCode/tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/23ShubhamCodes/LeetCode/tree/master/0074-search-a-2d-matrix) |
+| [0268-missing-number](https://github.com/23ShubhamCodes/LeetCode/tree/master/0268-missing-number) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/23ShubhamCodes/LeetCode/tree/master/0744-find-smallest-letter-greater-than-target) |
 ## Sorting
 |  |
@@ -195,6 +200,7 @@ Solved Problems of Leet_Code
 | [0088-merge-sorted-array](https://github.com/23ShubhamCodes/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/23ShubhamCodes/LeetCode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/23ShubhamCodes/LeetCode/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/23ShubhamCodes/LeetCode/tree/master/0268-missing-number) |
 | [0274-h-index](https://github.com/23ShubhamCodes/LeetCode/tree/master/0274-h-index) |
 | [0347-top-k-frequent-elements](https://github.com/23ShubhamCodes/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0414-third-maximum-number](https://github.com/23ShubhamCodes/LeetCode/tree/master/0414-third-maximum-number) |
