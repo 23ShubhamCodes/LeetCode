@@ -49,6 +49,7 @@ Solved Problems of Leet_Code
 | [0744-find-smallest-letter-greater-than-target](https://github.com/23ShubhamCodes/LeetCode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/23ShubhamCodes/LeetCode/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0832-flipping-an-image](https://github.com/23ShubhamCodes/LeetCode/tree/master/0832-flipping-an-image) |
+| [0860-lemonade-change](https://github.com/23ShubhamCodes/LeetCode/tree/master/0860-lemonade-change) |
 | [0905-sort-array-by-parity](https://github.com/23ShubhamCodes/LeetCode/tree/master/0905-sort-array-by-parity) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/23ShubhamCodes/LeetCode/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/23ShubhamCodes/LeetCode/tree/master/0961-n-repeated-element-in-size-2n-array) |
@@ -222,6 +223,7 @@ Solved Problems of Leet_Code
 | [0455-assign-cookies](https://github.com/23ShubhamCodes/LeetCode/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/23ShubhamCodes/LeetCode/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/23ShubhamCodes/LeetCode/tree/master/0605-can-place-flowers) |
+| [0860-lemonade-change](https://github.com/23ShubhamCodes/LeetCode/tree/master/0860-lemonade-change) |
 | [2706-buy-two-chocolates](https://github.com/23ShubhamCodes/LeetCode/tree/master/2706-buy-two-chocolates) |
 | [2789-largest-element-in-an-array-after-merge-operations](https://github.com/23ShubhamCodes/LeetCode/tree/master/2789-largest-element-in-an-array-after-merge-operations) |
 ## Sliding Window
