@@ -73,6 +73,7 @@ Solved Problems of Leet_Code
 | [1991-find-the-middle-index-in-array](https://github.com/23ShubhamCodes/LeetCode/tree/master/1991-find-the-middle-index-in-array) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/23ShubhamCodes/LeetCode/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/23ShubhamCodes/LeetCode/tree/master/2154-keep-multiplying-found-values-by-two) |
+| [2239-find-closest-number-to-zero](https://github.com/23ShubhamCodes/LeetCode/tree/master/2239-find-closest-number-to-zero) |
 | [2460-apply-operations-to-an-array](https://github.com/23ShubhamCodes/LeetCode/tree/master/2460-apply-operations-to-an-array) |
 | [2682-find-the-losers-of-the-circular-game](https://github.com/23ShubhamCodes/LeetCode/tree/master/2682-find-the-losers-of-the-circular-game) |
 | [2706-buy-two-chocolates](https://github.com/23ShubhamCodes/LeetCode/tree/master/2706-buy-two-chocolates) |
