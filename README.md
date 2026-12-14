@@ -14,6 +14,7 @@ Solved Problems of Leet_Code
 | [0035-search-insert-position](https://github.com/23ShubhamCodes/LeetCode/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/23ShubhamCodes/LeetCode/tree/master/0039-combination-sum) |
 | [0048-rotate-image](https://github.com/23ShubhamCodes/LeetCode/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/23ShubhamCodes/LeetCode/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/23ShubhamCodes/LeetCode/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/23ShubhamCodes/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0088-merge-sorted-array](https://github.com/23ShubhamCodes/LeetCode/tree/master/0088-merge-sorted-array) |
@@ -160,6 +161,7 @@ Solved Problems of Leet_Code
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/23ShubhamCodes/LeetCode/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/23ShubhamCodes/LeetCode/tree/master/0067-add-binary) |
 | [0289-game-of-life](https://github.com/23ShubhamCodes/LeetCode/tree/master/0289-game-of-life) |
 | [0495-teemo-attacking](https://github.com/23ShubhamCodes/LeetCode/tree/master/0495-teemo-attacking) |
@@ -337,6 +339,7 @@ Solved Problems of Leet_Code
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/23ShubhamCodes/LeetCode/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/23ShubhamCodes/LeetCode/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/23ShubhamCodes/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0289-game-of-life](https://github.com/23ShubhamCodes/LeetCode/tree/master/0289-game-of-life) |
 | [0463-island-perimeter](https://github.com/23ShubhamCodes/LeetCode/tree/master/0463-island-perimeter) |
