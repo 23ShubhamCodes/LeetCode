@@ -16,6 +16,7 @@ Solved Problems of Leet_Code
 | [0039-combination-sum](https://github.com/23ShubhamCodes/LeetCode/tree/master/0039-combination-sum) |
 | [0048-rotate-image](https://github.com/23ShubhamCodes/LeetCode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/23ShubhamCodes/LeetCode/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/23ShubhamCodes/LeetCode/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/23ShubhamCodes/LeetCode/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/23ShubhamCodes/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/23ShubhamCodes/LeetCode/tree/master/0075-sort-colors) |
@@ -236,6 +237,7 @@ Solved Problems of Leet_Code
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/23ShubhamCodes/LeetCode/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/23ShubhamCodes/LeetCode/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/23ShubhamCodes/LeetCode/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/23ShubhamCodes/LeetCode/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/23ShubhamCodes/LeetCode/tree/master/0605-can-place-flowers) |
@@ -250,6 +252,7 @@ Solved Problems of Leet_Code
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/23ShubhamCodes/LeetCode/tree/master/0055-jump-game) |
 | [0118-pascals-triangle](https://github.com/23ShubhamCodes/LeetCode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/23ShubhamCodes/LeetCode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/23ShubhamCodes/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
