@@ -10,13 +10,12 @@ public:
             {
                 ans[k]=nums[i]*nums[i];
                 i++;
-                k--;
             }
             else             {
                 ans[k]=nums[j]*nums[j];
                 j--;
-                k--;
             }
+            k--;
         }   
         return(ans);
     }
