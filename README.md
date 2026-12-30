@@ -159,6 +159,7 @@ Solved Problems of Leet_Code
 | [0520-detect-capital](https://github.com/23ShubhamCodes/LeetCode/tree/master/0520-detect-capital) |
 | [1189-maximum-number-of-balloons](https://github.com/23ShubhamCodes/LeetCode/tree/master/1189-maximum-number-of-balloons) |
 | [1436-destination-city](https://github.com/23ShubhamCodes/LeetCode/tree/master/1436-destination-city) |
+| [1507-reformat-date](https://github.com/23ShubhamCodes/LeetCode/tree/master/1507-reformat-date) |
 | [1544-make-the-string-great](https://github.com/23ShubhamCodes/LeetCode/tree/master/1544-make-the-string-great) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/23ShubhamCodes/LeetCode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1816-truncate-sentence](https://github.com/23ShubhamCodes/LeetCode/tree/master/1816-truncate-sentence) |
